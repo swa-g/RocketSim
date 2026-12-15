@@ -12,10 +12,29 @@ supports four tasks:
 Vehicle hardware, task conditions, rewards, learning settings, faults and
 telemetry can all be configured from the in-editor panel.
 
-This repository contains the simulator used in:
+RocketSim is part of the LANCER project (Learning Autonomous Navigation in
+Complex Environment using Reinforcement Learning) at the Faculty of Computer and
+Information Science, University of Ljubljana: <https://swa-g.github.io/LANCER/>.
 
-> David Muhic, Swarnendu Ghosh, Branko Ster.
-> LANCER — Learning Autonomous Navigation in Complex Environment using Reinforcement Learning.
+## Citing RocketSim
+
+If you use RocketSim, please cite (see also [CITATION.cff](CITATION.cff)):
+
+> Swarnendu Ghosh, David Muhič, Branko Šter. RocketSim: Benchmarking
+> Reinforcement-Learning Hover Control of a Reusable Booster. In *29th
+> International Multiconference Information Society (IS 2026)*, Ljubljana, 2026.
+> DOI: [10.70314/is.2026.skui.80](https://doi.org/10.70314/is.2026.skui.80)
+
+```bibtex
+@inproceedings{ghosh2026rocketsim,
+  author    = {Ghosh, Swarnendu and Muhi{\v c}, David and {\v S}ter, Branko},
+  title     = {{RocketSim}: Benchmarking Reinforcement-Learning Hover Control of a Reusable Booster},
+  booktitle = {29th International Multiconference Information Society (IS 2026)},
+  address   = {Ljubljana, Slovenia},
+  year      = {2026},
+  doi       = {10.70314/is.2026.skui.80}
+}
+```
 
 ## Requirements
 
@@ -112,3 +131,12 @@ Views and opinions expressed are however those of the author(s) only and do not
 necessarily reflect those of the European Union or European Research Executive
 Agency. Neither the European Union nor the granting authority can be held
 responsible for them.
+
+## License
+
+RocketSim is released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE)
+for the copyright and funding notice, which must be kept in copies and derived works.
+
+Unity packages included in the project, such as `Assets/TextMesh Pro`, belong to
+Unity Technologies and stay under the Unity Companion License; they are not covered
+by the Apache License of this repository.
