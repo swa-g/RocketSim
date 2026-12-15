@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/ThrusterHardwareTest.cs
 // Purpose: Performs a short engine firing probe and checks that thrust causes
 // plausible fuel use and motion for the configured thrust-to-weight ratio.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

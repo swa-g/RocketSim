@@ -4,8 +4,6 @@
 // success into harder target movement while objective thresholds interpolate
 // independently from the same normalized difficulty value.
 // Difficulty is normalized by parallel area count so hardware does not change the experiment.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

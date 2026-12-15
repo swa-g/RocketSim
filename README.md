@@ -80,12 +80,20 @@ hardware, so a model only works with the configuration its run recorded.
 `HoverFixed`, `HoverTrackSimple3`, `L10` and `L11`. To run one, select
 inference mode and enter the model's name as the run id.
 
-## Training from the command line
+## How training is launched
 
-Runs are normally started from the Run tab, which writes the run's own
-`TrainingConfig.yaml` before every experiment. The root
+Training is started from the Run tab in Play mode. The simulator writes the
+run's own `TrainingConfig.yaml`, then starts the ML-Agents trainer itself:
+
+```bash
+python -u -m mlagents.trainers.learn <run TrainingConfig.yaml> --run-id=<run-id> --force --torch-device cuda --seed <seed>
+```
+
+It uses the Python of the Conda environment above, looked up under your home
+folder in `Anaconda3`, `Miniconda3`, `anaconda3` or `miniconda3`. Each launch
+stores the trainer's full output in `results/<run-id>/run_logs/`. The root
 [`TrainingConfig.yaml`](TrainingConfig.yaml) is a reference copy of the PPO
-settings for manual `mlagents-learn` launches.
+settings.
 
 ## Telemetry plots
 
@@ -104,6 +112,8 @@ python tools/plot_telemetry.py path/to/telemetry_episodes.csv
 - [Reward definitions](docs/reward_functions.md)
 - [Landing curriculum](docs/landing_curriculum.md)
 - [Evaluation protocol](docs/evaluation_protocol.md)
+- [Modelling assumptions](docs/modelling_assumptions.md)
+- [Behavior contract and regression gates](docs/behavior_contract.md)
 - [Architecture overview](docs/rocket_sim_architecture_overview.svg)
 - [Detailed architecture graph](docs/rocket_sim_architecture_visual.svg)
 

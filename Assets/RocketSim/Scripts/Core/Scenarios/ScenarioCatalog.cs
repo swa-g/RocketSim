@@ -3,8 +3,6 @@
 // Purpose: Defines scenario identities plus shared scenario metadata and defaults.
 // This is the single lookup table for scenario names, starting fuel, goal
 // altitude, moving-target behavior, and default inference spawn ranges.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

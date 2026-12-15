@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/FinAxisHardwareTest.cs
 // Purpose: Sweeps grid-fin commands around each local axis and checks that the
 // rocket responds on the requested axis without excessive cross-axis motion.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

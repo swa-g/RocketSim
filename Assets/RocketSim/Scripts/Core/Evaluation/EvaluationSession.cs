@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Evaluation/EvaluationSession.cs
 // Purpose: Accumulates a fixed standardized evaluation suite and writes one
 // aggregate, analysis-ready JSON summary beside the detailed telemetry CSVs.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

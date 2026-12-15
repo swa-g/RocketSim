@@ -104,7 +104,7 @@ namespace RocketSim
 
         IEnumerator FinishAtEndOfFrame()
         {
-            // Do not destroy an agent from inside its EndEpisode call stack.
+            // Do not destroy an agent from inside its FinishEpisode call stack.
             yield return null;
             _areaHost?.StopActiveRunAndShowPreview();
             _areaHost = null;

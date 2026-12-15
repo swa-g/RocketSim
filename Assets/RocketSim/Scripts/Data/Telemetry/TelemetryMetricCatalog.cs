@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/TelemetryMetricCatalog.cs
 // Purpose: Defines the single ordered list of available telemetry columns,
 // including the config toggle and TelemetryRow field behind each column.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System.Collections.Generic;

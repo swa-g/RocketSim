@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/UI/RightConfigPanel.Faults.cs
 // Purpose: Builds the Faults tab for stochastic training faults and repeatable fixed evaluation faults.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine.UIElements;

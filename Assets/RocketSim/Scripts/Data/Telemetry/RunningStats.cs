@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/RunningStats.cs
 // Purpose: Computes a stable running mean and sample standard deviation without
 // retaining every telemetry value from an episode in memory.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

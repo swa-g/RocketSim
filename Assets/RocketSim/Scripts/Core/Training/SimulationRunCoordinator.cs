@@ -3,8 +3,6 @@
 // Purpose: Freezes a session and routes it to training, inference, or evaluation.
 // Main flow: validate draft -> freeze snapshot -> persist training revision ->
 // give a runtime copy to the area host -> start the requested runner.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

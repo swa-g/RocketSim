@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/TelemetryRowFormatter.cs
 // Purpose: Builds stable CSV headers and formats step or episode-summary rows
 // in exactly the metric order selected at run start.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

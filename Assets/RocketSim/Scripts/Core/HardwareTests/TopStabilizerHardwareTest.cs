@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/TopStabilizerHardwareTest.cs
 // Purpose: Exercises RCS pitch, yaw, and roll commands as a simple upper-stage
 // attitude-control smoke test and checks for angular response.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

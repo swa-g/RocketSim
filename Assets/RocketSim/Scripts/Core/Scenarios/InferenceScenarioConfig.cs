@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/Core/Scenarios/InferenceScenarioConfig.cs
 // Purpose: Stores editable inference spawn profiles for each supported scenario.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;
@@ -11,7 +9,7 @@ using UnityEngine;
 namespace RocketSim
 {
     /// <summary>
-    /// Separates reproducible thesis evaluation from the editable visual
+    /// Separates reproducible benchmark evaluation from the editable visual
     /// sandbox. StandardEvaluation deliberately ignores manual spawn ranges.
     /// </summary>
     public enum InferencePurpose

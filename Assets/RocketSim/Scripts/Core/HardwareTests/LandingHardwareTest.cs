@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/LandingHardwareTest.cs
 // Purpose: Runs a simple straight-engine landing burn and checks whether the
 // configured thrust, fuel, and mass can produce a controlled vertical touchdown.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

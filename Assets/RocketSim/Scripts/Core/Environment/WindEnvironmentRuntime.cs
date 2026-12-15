@@ -10,6 +10,10 @@ namespace RocketSim
     /// <summary>
     /// Produces a horizontal wind vector from the frozen environment settings.
     /// Gusts perturb the episode's prevailing direction instead of replacing it.
+    /// Gusts arrive as random events (a Poisson process) and the wind eases
+    /// toward each new gust with a first-order lag. This is a simple
+    /// disturbance model, not a spectral turbulence model such as Dryden or
+    /// von Kármán.
     /// </summary>
     internal sealed class WindEnvironmentRuntime
     {

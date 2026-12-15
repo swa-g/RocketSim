@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/EpisodeTelemetryAccumulator.cs
 // Purpose: Owns one RunningStats bucket per enabled metric for one area and
 // episode, producing compact episode mean and standard-deviation data.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System.Collections.Generic;

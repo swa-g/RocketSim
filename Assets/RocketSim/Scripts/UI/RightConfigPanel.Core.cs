@@ -3,8 +3,6 @@
 // Purpose: Coordinates the right-side panel lifecycle, shell, launch state, and shared UI helpers.
 // Main flow: build tabs from config objects -> validate before launch -> lock
 // experiment settings during a run -> unlock and restore preview after Stop/failure.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

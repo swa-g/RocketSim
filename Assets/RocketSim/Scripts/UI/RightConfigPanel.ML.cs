@@ -3,8 +3,6 @@
 // Purpose: Builds ML-Agents trainer controls for the right-side configuration panel.
 // Each control writes directly into MLAgentsConfig; that same object later
 // produces the YAML saved with the run and passed to mlagents-learn.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;
@@ -130,7 +128,7 @@ namespace RocketSim
 
         /// <summary>
         /// Builds the optional intrinsic curiosity signal. Its detailed controls
-        /// stay hidden while disabled to keep the normal thesis baseline clear.
+        /// stay hidden while disabled to keep the baseline configuration clear.
         /// </summary>
         void BuildCuriosityRewardSection(VisualElement root)
         {

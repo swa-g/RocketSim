@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Tasks/Landing/ChopstickCatchPlatform.cs
 // Purpose: Builds and updates the runtime chopstick-catch target, including its visible
 // non-colliding geometry and logical capture trigger.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

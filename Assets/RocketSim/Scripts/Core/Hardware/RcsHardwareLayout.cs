@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Hardware/RcsHardwareLayout.cs
 // Purpose: Defines the shared two-pod/eight-jet indexing, names, angles, and
 // local nozzle directions used by RCS geometry, visuals, physics, and tests.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

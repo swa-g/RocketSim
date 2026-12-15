@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/RcsVacuumHardwareTest.cs
 // Purpose: Fires positive, negative, and damping RCS patterns in near-vacuum
 // conditions and verifies measurable pitch, yaw, and roll response.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

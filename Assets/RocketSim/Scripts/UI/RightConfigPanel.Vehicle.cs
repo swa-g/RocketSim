@@ -3,8 +3,6 @@
 // Purpose: Builds the Vehicle tab: body, fuel, engines, fins, RCS, presets, validation, and derived readouts.
 // Main flow: edit a field -> mark hardware Custom -> update derived readouts ->
 // push the new config into the frozen preview. Active runs block this path.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

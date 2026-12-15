@@ -1,6 +1,6 @@
-# Refactor behavior contract
+# Behavior contract
 
-This document records the simulator behavior that the architecture refactor must preserve unless a later phase explicitly replaces it with a documented design.
+This document records simulator behavior that code changes must preserve unless a change explicitly replaces it with a documented design.
 
 ## Experiment configuration
 
@@ -27,14 +27,14 @@ This document records the simulator behavior that the architecture refactor must
 
 ## Regression gates
 
-Every refactor phase must satisfy these checks before it is committed:
+Every change must pass these checks before it is committed:
 
-1. `dotnet build Falcon9.sln --no-restore` completes without compiler errors.
+1. The project compiles without errors (in Unity, or with `dotnet build` on the generated solution).
 2. The Unity editor reports no new script-compilation errors.
-3. Existing reward, actuator, landing, curriculum, run-contract, policy-schema, evaluation, and preset tests remain valid or are replaced by equivalent tests for the new ownership model.
+3. Existing reward, actuator, landing, curriculum, run-contract, policy-schema, evaluation, and preset tests remain valid or are replaced by equivalent tests.
 4. Prefab references required by the runtime are validated after component ownership changes.
 5. No active runtime receives the editable configuration object used by the right configuration panel.
 
-## Intentional clean break
+## Run schema
 
-The refactor defines a new run/session schema. Runs written by earlier schemas are not migrated or guessed at. They are ignored by run discovery and rejected with a clear unsupported-schema message when addressed directly.
+The current run/session schema is not backward compatible. Runs written by earlier schemas are not migrated or guessed at. They are ignored by run discovery and rejected with a clear unsupported-schema message when addressed directly.

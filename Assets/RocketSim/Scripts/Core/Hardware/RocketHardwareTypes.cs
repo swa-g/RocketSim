@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Hardware/RocketHardwareTypes.cs
 // Purpose: Defines selectable hardware layouts and maps an octaweb burn group
 // to installed engines and agent control channels.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 namespace RocketSim

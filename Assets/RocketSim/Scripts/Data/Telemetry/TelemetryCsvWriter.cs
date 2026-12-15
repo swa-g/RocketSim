@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/TelemetryCsvWriter.cs
 // Purpose: Owns one CSV stream, preserves an existing run file, writes its
 // header once, and periodically flushes buffered rows to disk.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

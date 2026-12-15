@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/AerodynamicsHardwareTest.cs
 // Purpose: Runs a high-speed fall probe that checks dynamic pressure, lateral
 // damping, attitude response, and numerical stability of the aerodynamic model.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

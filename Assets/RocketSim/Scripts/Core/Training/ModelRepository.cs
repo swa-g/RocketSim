@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Training/ModelRepository.cs
 // Purpose: Maps a run id to its expected Unity Resources ONNX model path and
 // provides the small existence/load/error-message API used by inference.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using Unity.InferenceEngine;

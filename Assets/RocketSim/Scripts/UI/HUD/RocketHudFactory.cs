@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/UI/HUD/RocketHudFactory.cs
 // Purpose: Creates a fallback runtime Canvas, flight labels, curriculum labels,
 // and gimbal indicator when no hand-authored HUD is assigned in the scene.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using TMPro;

@@ -8,8 +8,26 @@ using UnityEngine;
 
 namespace RocketSim
 {
+    /// <summary>
+    /// Approximates each grid fin as a planar lifting surface: thin-airfoil lift
+    /// (2π·sin α) with a linear fade after the stall angle, plus a quadratic drag
+    /// rise. Real grid fins have higher drag and no sharp stall, so this is a
+    /// control-authority approximation, not a grid-fin aerodynamic model.
+    /// </summary>
     internal static class FinAerodynamicsModel
     {
+        /// <summary>Effective angle of attack (rad, about 23°) where lift starts to fade.</summary>
+        const float StallStartRad = 0.4f;
+
+        /// <summary>Angle range (rad, about 17°) over which lift fades from full to zero.</summary>
+        const float StallFadeWidthRad = 0.3f;
+
+        /// <summary>Fin drag coefficient at zero angle of attack.</summary>
+        const float ZeroLiftDragCoefficient = 0.05f;
+
+        /// <summary>Drag rise with angle of attack, multiplied by sin²α.</summary>
+        const float DragRiseCoefficient = 1.8f;
+
         /// <summary>
         /// Calculates the world-space lift and drag force for one grid fin from local deflection, air density, and air-relative velocity.
         /// </summary>
@@ -45,13 +63,13 @@ namespace RocketSim
             // Lift rises with angle at first, then fades after roughly 23 degrees
             // to approximate stall instead of allowing unlimited steering force.
             float clRaw = 2f * Mathf.PI * Mathf.Sin(effectiveAoARad);
-            float stallFade = Mathf.Clamp01(1f - (Mathf.Abs(effectiveAoARad) - 0.4f) / 0.3f);
+            float stallFade = Mathf.Clamp01(1f - (Mathf.Abs(effectiveAoARad) - StallStartRad) / StallFadeWidthRad);
             float cl = liftScale * clRaw * stallFade;
 
             Vector3 liftDir = Mathf.Sign(qFin) * tangentWorld;
             Vector3 liftForce = liftDir * (Mathf.Abs(qFin) * finArea * cl);
 
-            float cdInduced = 0.05f + 1.8f * Mathf.Sin(effectiveAoARad) * Mathf.Sin(effectiveAoARad);
+            float cdInduced = ZeroLiftDragCoefficient + DragRiseCoefficient * Mathf.Sin(effectiveAoARad) * Mathf.Sin(effectiveAoARad);
             float dragMag = Mathf.Abs(qFin) * finArea * cdInduced;
             Vector3 dragForce = -rocketTransform.up * (Mathf.Sign(vSpine) * dragMag);
 

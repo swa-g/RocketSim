@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/TelemetryConfig.cs
 // Purpose: Stores which families of telemetry columns are enabled and how many
 // engine/fin slots the current rocket needs in its run-specific CSV schema.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

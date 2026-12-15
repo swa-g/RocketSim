@@ -1,6 +1,6 @@
 # Policy evaluation protocol
 
-Use `Standard Evaluation` inference for thesis measurements. It runs a fixed number of episodes, records full-rate telemetry, writes a JSON aggregate beside the episode CSV, and stops automatically. `Manual Inference` remains for demonstrations and debugging.
+Use `Standard Evaluation` inference for benchmark measurements. It runs a fixed number of episodes, records full-rate telemetry, writes a JSON aggregate beside the episode CSV, and stops automatically. `Manual Inference` remains for demonstrations and debugging.
 
 ## Common evaluator contract
 

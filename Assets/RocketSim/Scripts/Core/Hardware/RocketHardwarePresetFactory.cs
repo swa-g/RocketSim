@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Hardware/RocketHardwarePresetFactory.cs
 // Purpose: Writes the two built-in vehicle starting points into
 // RocketPartsConfig. Custom and user-saved vehicles are never overwritten.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 namespace RocketSim

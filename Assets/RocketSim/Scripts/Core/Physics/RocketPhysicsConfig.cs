@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Physics/RocketPhysicsConfig.cs
 // Purpose: Stores runtime physics constants derived from the selected rocket
 // hardware and defines unambiguous thrust-authority calculations for telemetry.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

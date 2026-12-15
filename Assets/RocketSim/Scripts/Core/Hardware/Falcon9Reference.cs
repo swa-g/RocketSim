@@ -3,12 +3,17 @@
 // Purpose: Collects the reference dimensions, masses, propulsion values, fin
 // sizes, and RCS values used as the Falcon 9 baseline throughout the simulator.
 // One source prevents different systems from quietly using different baselines.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 namespace RocketSim
 {
+    /// <summary>
+    /// Approximate, publicly reported figures for the Falcon 9 first stage and
+    /// its Merlin 1D engines. They are not tied to one vehicle block (dry mass
+    /// and thrust differ between Full Thrust and Block 5), and the engine timing
+    /// values are simulator parameters, not published data. The Sandbox values
+    /// belong to the generic Simple vehicle.
+    /// </summary>
     public static class Falcon9Reference
     {
         public const float BodyRadiusM = 1.83f;

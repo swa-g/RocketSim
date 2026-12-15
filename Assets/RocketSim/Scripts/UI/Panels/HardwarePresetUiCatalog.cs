@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/UI/Panels/HardwarePresetUiCatalog.cs
 // Purpose: Keeps vehicle-preset labels/descriptions and octaweb burn-group order
 // out of the panel builder so UI metadata has one small source of truth.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 namespace RocketSim

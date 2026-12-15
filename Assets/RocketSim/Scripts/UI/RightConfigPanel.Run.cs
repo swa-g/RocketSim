@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/UI/RightConfigPanel.Run.cs
 // Purpose: Builds the Run tab: run naming/resume, saved inference runs, parallel areas, curriculum, and saved-config loading.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

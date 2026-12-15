@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/TelemetryMetricDescriptor.cs
 // Purpose: Binds one CSV column name to its enable condition and the function
 // that reads that numeric value from a TelemetryRow.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

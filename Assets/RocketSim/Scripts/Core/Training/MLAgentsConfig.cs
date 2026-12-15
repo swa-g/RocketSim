@@ -3,8 +3,6 @@
 // Purpose: Stores ML-Agents trainer settings and converts them to and from the YAML saved with each run.
 // Main flow: panel edits this object -> ToYAML writes a run configuration ->
 // mlagents-learn consumes it -> TryFromYAML restores it for later inspection.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

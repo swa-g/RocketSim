@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/Core/Agent/RocketAgentSchema.cs
 // Purpose: Builds the ML-Agents interface required by the selected vehicle.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using Unity.InferenceEngine;
@@ -69,7 +67,9 @@ namespace RocketSim
         public static int RcsActionOffset(int engineChannelCount, int finCount, bool separateEngineEnableActions = false) => FinActionOffset(engineChannelCount, separateEngineEnableActions) + finCount;
 
         /// <summary>
-        /// placeholder because of a bug in ML-Agents
+        /// The simulator uses continuous actions only, so there are no discrete
+        /// branches. An empty array is passed because ML-Agents expects a non-null
+        /// branch list.
         /// </summary>
         public static int[] DiscreteActionBranches(RocketPartsConfig parts)
         {

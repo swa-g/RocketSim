@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/RcsSeparationHardwareTest.cs
 // Purpose: Simulates a disturbed post-separation rocket in thin air and checks
 // whether RCS can reorient it toward a target and settle angular motion.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

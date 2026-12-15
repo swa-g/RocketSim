@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Curriculum/Tasks/ChopstickLandingCurriculum.cs
 // Purpose: Defines the shared landing-profile curve and tracks the chopstick
 // task's independent continuous curriculum state.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

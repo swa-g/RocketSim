@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/HardwareTests/IRocketHardwareTest.cs
 // Purpose: Defines the minimal lifecycle shared by every scripted hardware test
 // so the controller can prepare, step, stop, and report them uniformly.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 namespace RocketSim

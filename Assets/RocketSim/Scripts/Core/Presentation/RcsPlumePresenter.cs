@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Presentation/RcsPlumePresenter.cs
 // Purpose: Mirrors RCS valve commands with generated cold-gas meshes, lights,
 // and particles. It changes presentation only, never physical thrust.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

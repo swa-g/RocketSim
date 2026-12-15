@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/Core/Agent/FalconAgent.Core.cs
 // Purpose: Runs the main FalconAgent lifecycle: initialization, episode reset, physics step orchestration, rewards, and episode ending.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;
@@ -219,10 +217,13 @@ namespace RocketSim
                 for (int i = 0; i < RocketAgentSchema.LandingFootObservationCount; i++)
                     sensor.AddObservation(IsLandingFootOnPad(i) ? 1f : 0f);
         }
-        
+
+        /// <summary>
+        /// Keyboard control is not provided, so Heuristic mode sends no actuator
+        /// commands. Use the hardware-test panel to drive actuators by hand.
+        /// </summary>
         public override void Heuristic(in ActionBuffers actionsOut)
         {
-            //placeholder for ML-agents to be happy
         }
 
         /// <summary>
@@ -372,16 +373,16 @@ namespace RocketSim
                 if (envConfig.scenario == ScenarioType.Hover && envConfig.IsStandardEvaluation && !_episodeEndedThisStep && _episodeElapsedSeconds >= EvaluationConfig.FixedHoverDurationSeconds)
                 {
                     _episodeTerminationReason = EpisodeTerminationReason.HoverEvaluationHorizon;
-                    EndEpisode();
+                    FinishEpisode();
                 }
 
                 // Evaluation uses a hard per-target deadline. Detect it before
-                // ordinary step logging so EndEpisode writes the terminal sample
+                // ordinary step logging so FinishEpisode writes the terminal sample
                 // exactly once. A capture on the deadline wins over timeout.
                 if (envConfig.scenario == ScenarioType.HoverTracking && envConfig.IsStandardEvaluation && !_hoverTrackTargetReachedThisStep && !_episodeEndedThisStep && _hoverTrackSegmentElapsedTime >= envConfig.HoverTrackAttemptWindowSeconds)
                 {
                     _episodeTerminationReason = EpisodeTerminationReason.HoverTrackingTargetTimeout;
-                    EndEpisode();
+                    FinishEpisode();
                 }
 
                 if (!_telemetryLoggedThisStep)
@@ -408,7 +409,7 @@ namespace RocketSim
         /// <summary>
         /// Ends the current ML-Agents episode, logs the final telemetry row, flushes the episode summary, and notifies curriculum owners.
         /// </summary>
-        public new void EndEpisode()
+        public void FinishEpisode()
         {
             if (_episodeEndedThisStep) return;
 

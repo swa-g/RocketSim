@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Training/TrainingProcessLauncher.cs
 // Purpose: Builds the mlagents-learn command, launches it inside the configured
 // Conda environment, captures its output, and inspects the communicator port.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

@@ -10,6 +10,19 @@ namespace RocketSim
 {
     public partial class FalconAgent
     {
+        // Body drag coefficients. They are constant: no Mach-number or
+        // angle-of-attack tables are used, which is adequate for the subsonic
+        // terminal-descent envelope the tasks spawn in (see docs/modelling_assumptions.md).
+
+        /// <summary>Axial (along the body axis) drag coefficient, referenced to the cross-section area.</summary>
+        const float AxialDragCoefficient = 0.30f;
+
+        /// <summary>Crossflow drag coefficient of a cylinder, referenced to the projected side area.</summary>
+        const float CrossflowDragCoefficient = 1.0f;
+
+        /// <summary>Extra axial drag while descending tail-first, referenced to the cross-section area.</summary>
+        const float TailFirstBaseDragCoefficient = 0.12f;
+
         /// <summary>
         /// Converts the rocket altitude into a sea-level pressure ratio used by engine and aerodynamic calculations.
         /// </summary>
@@ -129,7 +142,7 @@ namespace RocketSim
             aoaDeg = Mathf.Min(bodyAxisAngleDeg, 180f - bodyAxisAngleDeg);
 
             // Axial drag, signed so it opposes motion during ascent and descent.
-            float axialDrag = 0.5f * rho * 0.30f * cfg.A_axial * vAxial * Mathf.Abs(vAxial);
+            float axialDrag = 0.5f * rho * AxialDragCoefficient * cfg.A_axial * vAxial * Mathf.Abs(vAxial);
             axialForceMag += Mathf.Abs(axialDrag);
             rb.AddForce(-transform.up * axialDrag);
 
@@ -138,7 +151,7 @@ namespace RocketSim
             // Broadside drag at the center of pressure.
             if (vLat > 0.01f)
             {
-                float lateralDrag = 0.5f * rho * 1.0f * cfg.A_projectedSide * vLat * vLat;
+                float lateralDrag = 0.5f * rho * CrossflowDragCoefficient * cfg.A_projectedSide * vLat * vLat;
                 lateralForceMag += lateralDrag;
                 Vector3 lateralDir = -transform.TransformDirection(vLatLocal.normalized);
                 rb.AddForceAtPosition(lateralDir * lateralDrag, cpWorld);
@@ -147,7 +160,7 @@ namespace RocketSim
             // Base drag is active when descending tail-first.
             if (vAxial < -0.1f)
             {
-                float baseDragMag = 0.5f * rho * 0.12f * cfg.A_axial * vAxial * vAxial;
+                float baseDragMag = 0.5f * rho * TailFirstBaseDragCoefficient * cfg.A_axial * vAxial * vAxial;
                 axialForceMag += baseDragMag;
                 rb.AddForce(transform.up * baseDragMag);
             }

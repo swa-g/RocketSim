@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/Telemetry/TelemetryRunContext.cs
 // Purpose: Creates one run's telemetry directory and safe, predictable file
 // paths for per-step and per-episode CSV output.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System.IO;

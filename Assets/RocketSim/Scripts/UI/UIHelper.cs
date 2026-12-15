@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/UI/UIHelper.cs
 // Purpose: Builds the panel's repeated labels, sliders, toggles, buttons, and
 // foldouts with one consistent visual structure and callback pattern.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;

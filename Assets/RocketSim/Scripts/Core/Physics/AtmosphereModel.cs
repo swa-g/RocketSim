@@ -1,7 +1,9 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/Core/Physics/AtmosphereModel.cs
 // Purpose: Provides the deliberately simple exponential atmosphere and converts
-// pressure into altitude-dependent engine thrust and efficiency.
+// pressure into altitude-dependent engine thrust and efficiency. It replaces the
+// ISA (1976) standard atmosphere and differs from it by a few percent at the
+// altitudes the tasks use (up to about 1 km).
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

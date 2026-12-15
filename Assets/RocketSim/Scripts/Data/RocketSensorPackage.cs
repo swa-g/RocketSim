@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Data/RocketSensorPackage.cs
 // Purpose: Derives IMU-like acceleration, rotation, heating, and simplified
 // structural-load measurements from the Rigidbody after each physics step.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using UnityEngine;

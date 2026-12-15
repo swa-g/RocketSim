@@ -160,8 +160,8 @@ namespace RocketSim
             float altitudeProximity01 = Exp01(t.verticalError, s.hoverAltitudeFalloffM);
             float planarProximity01 = Exp01(t.planarDistance, s.hoverPlanarFalloffM);
 
-            // HoverSimple4 exposed a reward-hacking path in the old additive
-            // baseline: a calm, upright vehicle could earn most of the reward
+            // An earlier additive reward allowed reward hacking: a calm, upright
+            // vehicle could earn most of the reward
             // indefinitely while remaining far above the commanded altitude.
             // Gate every positive term by joint target proximity so satisfying
             // only one position axis, or merely surviving elsewhere, cannot

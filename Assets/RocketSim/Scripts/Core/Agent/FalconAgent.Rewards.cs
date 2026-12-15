@@ -30,18 +30,18 @@ namespace RocketSim
 
             _episodeTerminationReason = decision.terminationReason;
             LogLandingEpisodeEnd(decision.terminationReason, terms, context, decision.terminalReward);
-            EndEpisode();
+            FinishEpisode();
         }
 
         /// <summary>Applies rate, event, and terminal values at their correct cadence.</summary>
         void ApplyRewardDecision(RewardDecision decision)
         {
             // A shaping rate is integrated over simulated time. Event and terminal values are already one-off values and are not scaled.
-            AddReward(decision.shapingRate * Time.fixedDeltaTime);
+            AddTrackedReward(decision.shapingRate * Time.fixedDeltaTime);
             if (decision.eventReward != 0f)
-                AddReward(decision.eventReward);
+                AddTrackedReward(decision.eventReward);
             if (decision.hasTerminalReward)
-                AddReward(decision.terminalReward);
+                AddTrackedReward(decision.terminalReward);
 
             if (!decision.successTerminal) return;
 
@@ -53,7 +53,7 @@ namespace RocketSim
         /// <summary>
         /// Adds an ML-Agents reward and the identical value to step telemetry.
         /// </summary>
-        public new void AddReward(float reward)
+        void AddTrackedReward(float reward)
         {
             _stepReward += reward;
             base.AddReward(reward);

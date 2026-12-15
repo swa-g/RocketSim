@@ -1,8 +1,6 @@
 // -----------------------------------------------------------------------------
 // File: Assets/RocketSim/Scripts/UI/RightConfigPanel.Task.cs
 // Purpose: Builds the Task tab for training and inference, including scenario cards, spawn ranges, and task-specific targets.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System;
@@ -143,7 +141,7 @@ namespace RocketSim
             }
 
             root.Add(BuildGroupDetail(
-                "Manual inference keeps editable spawn ranges for visual inspection. Its episodes are not the standardized thesis benchmark."));
+                "Manual inference keeps editable spawn ranges for visual inspection. Its episodes are not the standardized benchmark."));
             root.Add(UIHelper.SectionLabel("Simulation Scenario"));
 
             var grid = new VisualElement();

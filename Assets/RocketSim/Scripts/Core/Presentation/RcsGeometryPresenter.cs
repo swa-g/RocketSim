@@ -2,8 +2,6 @@
 // File: Assets/RocketSim/Scripts/Core/Presentation/RcsGeometryPresenter.cs
 // Purpose: Presents simple pod, nozzle, plume, light, particle, and material
 // objects for the Falcon-style RCS without requiring a separate prefab asset.
-// Documentation: Comments in this file use plain language to describe intent,
-// so the simulator architecture is easier to understand and maintain.
 // -----------------------------------------------------------------------------
 
 using System.Collections.Generic;
