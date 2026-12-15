@@ -1,4 +1,9 @@
 # RocketSim
+TO DO:
+1. Public release - code
+2. pip wheel + container
+3. API Documentation and User Manual (GUI Screenshots)
+
 
 David Muhic, Swarnendu Ghosh, Branko Ster.
 LANCER — Learning Autonomous Navigation in Complex Environment using Reinforcement
