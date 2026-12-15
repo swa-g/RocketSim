@@ -1,0 +1,20 @@
+RocketSim
+Copyright 2026 Swarnendu Ghosh, David Muhič and Branko Šter
+Faculty of Computer and Information Science, University of Ljubljana, Slovenia
+
+This product includes software developed within the LANCER project
+(https://swa-g.github.io/LANCER/).
+
+This work is co-funded by the European Union's Horizon Europe research and
+innovation programme under the Marie Skłodowska-Curie COFUND Postdoctoral
+Programme, grant agreement No. 101081355 – SMASH, and by the Republic of
+Slovenia and the European Union from the European Regional Development Fund.
+It was also supported by the Slovenian Research and Innovation Agency (ARIS),
+research programme P2-0241.
+
+Third-party components:
+- Assets/TextMesh Pro and other Unity packages are provided by Unity
+  Technologies under the Unity Companion License
+  (https://unity.com/legal/licenses/unity-companion-license). They are not
+  covered by the Apache License 2.0 of this repository.
+- Unity ML-Agents is provided by Unity Technologies under the Apache License 2.0.
